@@ -98,6 +98,7 @@ def main():
 
                 programador = Programador(nombre_prog, apellido_prog)
                 equipo.anadir(programador)
+                break
 
             except NombreConDigitosError as e:
                 print(f"[Error] {e} Intente de nuevo.")
